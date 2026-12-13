@@ -1,17 +1,20 @@
 # Ignorar o ambiente virtual
 venv/
-.env/
+.venv/
+env/
 
 # Ignorar arquivos de cache do Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pyc
-*.sqlite3
+*.py[cod]
+*$py.class
 
 # Ignorar arquivos de banco de dados SQLite
+db.sqlite3
 *.sqlite3
+
+# Variáveis de ambiente
+.env
+.env.*
 
 # Ignorar arquivos de configuração local
 settings/local.py
@@ -20,6 +23,8 @@ settings/local.py
 # Ignorar arquivos de mídia e estáticos gerados
 /media/
 /staticfiles/
+qrcodes/images/
+qrcodes/logos/
 
 # Ignorar arquivos de IDE
 .vscode/
@@ -34,19 +39,3 @@ node_modules/
 # Ignorar arquivos do sistema operacional
 .DS_Store
 Thumbs.db
-
-# Ignorar arquivos de backup
-qrcode/images/*.png
-qrcode/images/*.svg
-qrcode/images/*.pdf
-qrcode/images/*.jpg
-qrcode/images/*.jpeg
-qrcode/images/*.bmp
-qrcode/images/*.tiff
-qrcode/images/*.webp
-qrcode/logo/*.png
-qrcode/logo/*.svg
-qrcode/logo/*.pdf
-qrcode/logo/*.jpg
-qrcode/logo/*.jpeg
-qrcode/logo/*.bmp
